@@ -6,7 +6,7 @@ load_dotenv()
 
 from evals.dataset import EXAMPLES  # noqa: E402
 
-DATASET = "day3-support-agent"
+DATASET = "h3-system"
 client = Client()
 
 if client.has_dataset(dataset_name=DATASET):
