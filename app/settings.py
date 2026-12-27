@@ -14,7 +14,7 @@ class Settings(BaseSettings):
     fallback_model: str | None = None   # used in Step 12
     refund_limit_egp: float = 1000      # refunds above this need a person
     embedding_model: str = "openai:text-embedding-3-small"   # Step 3b
-    min_relevance: float = 0.3          # Step 3b: weaker matches are dropped
+    min_relevance: float | None = None  # Optional similarity cutoff override
 
 
 settings = Settings()
