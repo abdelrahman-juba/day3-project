@@ -1,0 +1,23 @@
+{
+  "E100": {
+    "name": "Hana",
+    "years_of_service": 3,
+    "leave_balance_days": 12,
+    "on_probation": false,
+    "manager": "E200"
+  },
+  "E101": {
+    "name": "Omar",
+    "years_of_service": 0,
+    "leave_balance_days": 4,
+    "on_probation": true,
+    "manager": "E200"
+  },
+  "E102": {
+    "name": "Laila",
+    "years_of_service": 11,
+    "leave_balance_days": 27,
+    "on_probation": false,
+    "manager": "E201"
+  }
+}
